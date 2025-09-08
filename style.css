@@ -1,0 +1,47 @@
+*{
+    margin: 0px;
+    font-family: "Averia Libre", system-ui;
+    font-weight: 700;
+    font-style: normal;
+    padding: 0px;
+}
+header {
+    background-image: linear-gradient(to right, rgb(231, 217, 68), rgb(255, 255, 255));
+    padding: 15px;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav ul{
+    list-style: none;
+    display: flex;
+}
+header nav ul li{
+    display: flex;
+    margin-left: 30px;
+}
+header nav div h3{
+    color: rgb(0, 0, 0);
+    margin-left: 15px;
+}
+header nav ul li a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin-left: 20px;
+}
+header nav ul li a.active,
+header nav ul li a:hover{
+    color: rgb(226, 177, 43);
+}
+.banner{
+    width: 100%;
+    overflow: hidden;
+}
+.banner img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
